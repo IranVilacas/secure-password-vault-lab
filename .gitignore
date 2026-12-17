@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Cofres e segredos — nunca versione um cofre, mesmo de teste
+*.vault.json
+vault.json
+demo.vault.json
+*.tmp
+.env
+
+# Editores / SO
+.idea/
+.vscode/
+.DS_Store

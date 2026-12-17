@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secure-password-vault-lab"
+version = "1.0.0"
+description = "Cofre de senhas local educacional em Python (somente biblioteca padrão)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "IranVilacas" }]
+keywords = ["password-manager", "pbkdf2", "hmac", "security", "educational"]
+dependencies = []
+
+[project.scripts]
+secure-vault = "secure_vault.cli:main"
+
+[tool.setuptools]
+packages = ["secure_vault"]
